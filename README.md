@@ -158,6 +158,6 @@ This project is developed for educational and defensive cybersecurity purposes. 
 ---
 
 **Project:** AI-Based Phishing Detection System  
-**Developer:** Harman Rana  
+**Developer:** Aditya Thakur  
 **Degree:** B.Tech Computer Science and Engineering (Artificial Intelligence)  
 **Project Type:** Final-Year Capstone
